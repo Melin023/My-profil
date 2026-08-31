@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Diri - Rifda Melinda</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #1a1a24;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background: #252636;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            width: 100%;
+            max-width: 500px;
+            overflow: hidden;
+            border: 1px solid #36384d;
+        }
+        .header {
+            background: linear-gradient(135deg, #ff4b2b, #ff416c);
+            padding: 30px 20px;
+            text-align: center;
+            color: white;
+        }
+        .header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+        .header p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 25px;
+        }
+        .info-group {
+            margin-bottom: 20px;
+        }
+        .info-group:last-child {
+            margin-bottom: 0;
+        }
+        .label {
+            font-size: 0.85rem;
+            color: #a0a0b0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+        .value {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffffff;
+        }
+        .tags {
+            display: flex;
+            gap: 10px;
+            margin-top: 8px;
+            flex-wrap: wrap;
+        }
+        .tag {
+            background-color: #36384d;
+            color: #ff416c;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid #4a4d69;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <h1>Rifda Melinda</h1>
+            <p>Kabupaten Bulukumba</p>
+        </div>
+        <div class="content">
+            <div class="info-group">
+                <div class="label">Nama Lengkap</div>
+                <div class="value">Rifda Melinda</div>
+            </div>
+            
+            <div class="info-group">
+                <div class="label">Asal Daerah</div>
+                <div class="value">Kabupaten Bulukumba, Sulawesi Selatan</div>
+            </div>
+
+            <div class="info-group">
+                <div class="label">Hobi & Minat</div>
+                <div class="tags">
+                    <span class="tag">🎮 Bermain Game</span>
+                    <span class="tag">🏍️ Memodif Motor</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
